@@ -1,0 +1,15 @@
+from enum import Enum
+from typing import Annotated, TypeAlias
+
+from ...core import open_enum_validator
+
+
+class XAmzTargetDescribeMetadataModelConversions(str, Enum):
+    AMAZON_DM_SV20160101_DESCRIBE_METADATA_MODEL_CONVERSIONS = "AmazonDMSv20160101.DescribeMetadataModelConversions"
+
+    __str__ = str.__str__
+
+
+XAmzTargetDescribeMetadataModelConversionsOrStr: TypeAlias = Annotated[
+    XAmzTargetDescribeMetadataModelConversions | str, open_enum_validator(XAmzTargetDescribeMetadataModelConversions)
+]

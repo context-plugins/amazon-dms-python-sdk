@@ -1,0 +1,1424 @@
+from . import enums
+from .access_denied_fault import AccessDeniedFault, AccessDeniedFaultDict
+from .access_denied_fault_error import AccessDeniedFaultError, AccessDeniedFaultErrorDict
+from .account_quota import AccountQuota, AccountQuotaDict
+from .add_tags_to_resource_message import AddTagsToResourceMessage, AddTagsToResourceMessageDict
+from .apply_pending_maintenance_action_message import (
+    ApplyPendingMaintenanceActionMessage,
+    ApplyPendingMaintenanceActionMessageDict,
+)
+from .apply_pending_maintenance_action_response import (
+    ApplyPendingMaintenanceActionResponse,
+    ApplyPendingMaintenanceActionResponseDict,
+)
+from .availability_zone import AvailabilityZone, AvailabilityZoneDict
+from .batch_start_recommendations_error_entry import (
+    BatchStartRecommendationsErrorEntry,
+    BatchStartRecommendationsErrorEntryDict,
+)
+from .batch_start_recommendations_request import BatchStartRecommendationsRequest, BatchStartRecommendationsRequestDict
+from .batch_start_recommendations_response import (
+    BatchStartRecommendationsResponse,
+    BatchStartRecommendationsResponseDict,
+)
+from .cancel_metadata_model_conversion_message import (
+    CancelMetadataModelConversionMessage,
+    CancelMetadataModelConversionMessageDict,
+)
+from .cancel_metadata_model_conversion_response import (
+    CancelMetadataModelConversionResponse,
+    CancelMetadataModelConversionResponseDict,
+)
+from .cancel_metadata_model_creation_message import (
+    CancelMetadataModelCreationMessage,
+    CancelMetadataModelCreationMessageDict,
+)
+from .cancel_metadata_model_creation_response import (
+    CancelMetadataModelCreationResponse,
+    CancelMetadataModelCreationResponseDict,
+)
+from .cancel_replication_task_assessment_run_message import (
+    CancelReplicationTaskAssessmentRunMessage,
+    CancelReplicationTaskAssessmentRunMessageDict,
+)
+from .cancel_replication_task_assessment_run_response import (
+    CancelReplicationTaskAssessmentRunResponse,
+    CancelReplicationTaskAssessmentRunResponseDict,
+)
+from .certificate import Certificate, CertificateDict
+from .collector_health_check import CollectorHealthCheck, CollectorHealthCheckDict
+from .collector_not_found_fault import CollectorNotFoundFault, CollectorNotFoundFaultDict
+from .collector_not_found_fault_error import CollectorNotFoundFaultError, CollectorNotFoundFaultErrorDict
+from .collector_response import CollectorResponse, CollectorResponseDict
+from .collector_short_info_response import CollectorShortInfoResponse, CollectorShortInfoResponseDict
+from .compute_config import ComputeConfig, ComputeConfigDict
+from .connection import Connection, ConnectionDict
+from .create_data_migration_message import CreateDataMigrationMessage, CreateDataMigrationMessageDict
+from .create_data_migration_response import CreateDataMigrationResponse, CreateDataMigrationResponseDict
+from .create_data_provider_message import CreateDataProviderMessage, CreateDataProviderMessageDict
+from .create_data_provider_response import CreateDataProviderResponse, CreateDataProviderResponseDict
+from .create_endpoint_message import CreateEndpointMessage, CreateEndpointMessageDict
+from .create_endpoint_response import CreateEndpointResponse, CreateEndpointResponseDict
+from .create_event_subscription_message import CreateEventSubscriptionMessage, CreateEventSubscriptionMessageDict
+from .create_event_subscription_response import CreateEventSubscriptionResponse, CreateEventSubscriptionResponseDict
+from .create_fleet_advisor_collector_request import (
+    CreateFleetAdvisorCollectorRequest,
+    CreateFleetAdvisorCollectorRequestDict,
+)
+from .create_fleet_advisor_collector_response import (
+    CreateFleetAdvisorCollectorResponse,
+    CreateFleetAdvisorCollectorResponseDict,
+)
+from .create_instance_profile_message import CreateInstanceProfileMessage, CreateInstanceProfileMessageDict
+from .create_instance_profile_response import CreateInstanceProfileResponse, CreateInstanceProfileResponseDict
+from .create_migration_project_message import CreateMigrationProjectMessage, CreateMigrationProjectMessageDict
+from .create_migration_project_response import CreateMigrationProjectResponse, CreateMigrationProjectResponseDict
+from .create_replication_config_message import CreateReplicationConfigMessage, CreateReplicationConfigMessageDict
+from .create_replication_config_response import CreateReplicationConfigResponse, CreateReplicationConfigResponseDict
+from .create_replication_instance_message import CreateReplicationInstanceMessage, CreateReplicationInstanceMessageDict
+from .create_replication_instance_response import (
+    CreateReplicationInstanceResponse,
+    CreateReplicationInstanceResponseDict,
+)
+from .create_replication_subnet_group_message import (
+    CreateReplicationSubnetGroupMessage,
+    CreateReplicationSubnetGroupMessageDict,
+)
+from .create_replication_subnet_group_response import (
+    CreateReplicationSubnetGroupResponse,
+    CreateReplicationSubnetGroupResponseDict,
+)
+from .create_replication_task_message import CreateReplicationTaskMessage, CreateReplicationTaskMessageDict
+from .create_replication_task_response import CreateReplicationTaskResponse, CreateReplicationTaskResponseDict
+from .data_migration import DataMigration, DataMigrationDict
+from .data_migration_settings import DataMigrationSettings, DataMigrationSettingsDict
+from .data_migration_statistics import DataMigrationStatistics, DataMigrationStatisticsDict
+from .data_provider import DataProvider, DataProviderDict
+from .data_provider_descriptor import DataProviderDescriptor, DataProviderDescriptorDict
+from .data_provider_descriptor_definition import DataProviderDescriptorDefinition, DataProviderDescriptorDefinitionDict
+from .data_provider_settings import DataProviderSettings, DataProviderSettingsDict
+from .database_instance_software_details_response import (
+    DatabaseInstanceSoftwareDetailsResponse,
+    DatabaseInstanceSoftwareDetailsResponseDict,
+)
+from .database_response import DatabaseResponse, DatabaseResponseDict
+from .database_short_info_response import DatabaseShortInfoResponse, DatabaseShortInfoResponseDict
+from .default_error_details import DefaultErrorDetails, DefaultErrorDetailsDict
+from .delete_certificate_message import DeleteCertificateMessage, DeleteCertificateMessageDict
+from .delete_certificate_response import DeleteCertificateResponse, DeleteCertificateResponseDict
+from .delete_collector_request import DeleteCollectorRequest, DeleteCollectorRequestDict
+from .delete_connection_message import DeleteConnectionMessage, DeleteConnectionMessageDict
+from .delete_connection_response import DeleteConnectionResponse, DeleteConnectionResponseDict
+from .delete_data_migration_message import DeleteDataMigrationMessage, DeleteDataMigrationMessageDict
+from .delete_data_migration_response import DeleteDataMigrationResponse, DeleteDataMigrationResponseDict
+from .delete_data_provider_message import DeleteDataProviderMessage, DeleteDataProviderMessageDict
+from .delete_data_provider_response import DeleteDataProviderResponse, DeleteDataProviderResponseDict
+from .delete_endpoint_message import DeleteEndpointMessage, DeleteEndpointMessageDict
+from .delete_endpoint_response import DeleteEndpointResponse, DeleteEndpointResponseDict
+from .delete_event_subscription_message import DeleteEventSubscriptionMessage, DeleteEventSubscriptionMessageDict
+from .delete_event_subscription_response import DeleteEventSubscriptionResponse, DeleteEventSubscriptionResponseDict
+from .delete_fleet_advisor_databases_request import (
+    DeleteFleetAdvisorDatabasesRequest,
+    DeleteFleetAdvisorDatabasesRequestDict,
+)
+from .delete_fleet_advisor_databases_response import (
+    DeleteFleetAdvisorDatabasesResponse,
+    DeleteFleetAdvisorDatabasesResponseDict,
+)
+from .delete_instance_profile_message import DeleteInstanceProfileMessage, DeleteInstanceProfileMessageDict
+from .delete_instance_profile_response import DeleteInstanceProfileResponse, DeleteInstanceProfileResponseDict
+from .delete_migration_project_message import DeleteMigrationProjectMessage, DeleteMigrationProjectMessageDict
+from .delete_migration_project_response import DeleteMigrationProjectResponse, DeleteMigrationProjectResponseDict
+from .delete_replication_config_message import DeleteReplicationConfigMessage, DeleteReplicationConfigMessageDict
+from .delete_replication_config_response import DeleteReplicationConfigResponse, DeleteReplicationConfigResponseDict
+from .delete_replication_instance_message import DeleteReplicationInstanceMessage, DeleteReplicationInstanceMessageDict
+from .delete_replication_instance_response import (
+    DeleteReplicationInstanceResponse,
+    DeleteReplicationInstanceResponseDict,
+)
+from .delete_replication_subnet_group_message import (
+    DeleteReplicationSubnetGroupMessage,
+    DeleteReplicationSubnetGroupMessageDict,
+)
+from .delete_replication_task_assessment_run_message import (
+    DeleteReplicationTaskAssessmentRunMessage,
+    DeleteReplicationTaskAssessmentRunMessageDict,
+)
+from .delete_replication_task_assessment_run_response import (
+    DeleteReplicationTaskAssessmentRunResponse,
+    DeleteReplicationTaskAssessmentRunResponseDict,
+)
+from .delete_replication_task_message import DeleteReplicationTaskMessage, DeleteReplicationTaskMessageDict
+from .delete_replication_task_response import DeleteReplicationTaskResponse, DeleteReplicationTaskResponseDict
+from .describe_account_attributes_response import (
+    DescribeAccountAttributesResponse,
+    DescribeAccountAttributesResponseDict,
+)
+from .describe_applicable_individual_assessments_message import (
+    DescribeApplicableIndividualAssessmentsMessage,
+    DescribeApplicableIndividualAssessmentsMessageDict,
+)
+from .describe_applicable_individual_assessments_response import (
+    DescribeApplicableIndividualAssessmentsResponse,
+    DescribeApplicableIndividualAssessmentsResponseDict,
+)
+from .describe_certificates_message import DescribeCertificatesMessage, DescribeCertificatesMessageDict
+from .describe_certificates_response import DescribeCertificatesResponse, DescribeCertificatesResponseDict
+from .describe_connections_message import DescribeConnectionsMessage, DescribeConnectionsMessageDict
+from .describe_connections_response import DescribeConnectionsResponse, DescribeConnectionsResponseDict
+from .describe_conversion_configuration_message import (
+    DescribeConversionConfigurationMessage,
+    DescribeConversionConfigurationMessageDict,
+)
+from .describe_conversion_configuration_response import (
+    DescribeConversionConfigurationResponse,
+    DescribeConversionConfigurationResponseDict,
+)
+from .describe_data_migrations_message import DescribeDataMigrationsMessage, DescribeDataMigrationsMessageDict
+from .describe_data_migrations_response import DescribeDataMigrationsResponse, DescribeDataMigrationsResponseDict
+from .describe_data_providers_message import DescribeDataProvidersMessage, DescribeDataProvidersMessageDict
+from .describe_data_providers_response import DescribeDataProvidersResponse, DescribeDataProvidersResponseDict
+from .describe_endpoint_settings_message import DescribeEndpointSettingsMessage, DescribeEndpointSettingsMessageDict
+from .describe_endpoint_settings_response import DescribeEndpointSettingsResponse, DescribeEndpointSettingsResponseDict
+from .describe_endpoint_types_message import DescribeEndpointTypesMessage, DescribeEndpointTypesMessageDict
+from .describe_endpoint_types_response import DescribeEndpointTypesResponse, DescribeEndpointTypesResponseDict
+from .describe_endpoints_message import DescribeEndpointsMessage, DescribeEndpointsMessageDict
+from .describe_endpoints_response import DescribeEndpointsResponse, DescribeEndpointsResponseDict
+from .describe_engine_versions_message import DescribeEngineVersionsMessage, DescribeEngineVersionsMessageDict
+from .describe_engine_versions_response import DescribeEngineVersionsResponse, DescribeEngineVersionsResponseDict
+from .describe_event_categories_message import DescribeEventCategoriesMessage, DescribeEventCategoriesMessageDict
+from .describe_event_categories_response import DescribeEventCategoriesResponse, DescribeEventCategoriesResponseDict
+from .describe_event_subscriptions_message import (
+    DescribeEventSubscriptionsMessage,
+    DescribeEventSubscriptionsMessageDict,
+)
+from .describe_event_subscriptions_response import (
+    DescribeEventSubscriptionsResponse,
+    DescribeEventSubscriptionsResponseDict,
+)
+from .describe_events_message import DescribeEventsMessage, DescribeEventsMessageDict
+from .describe_events_response import DescribeEventsResponse, DescribeEventsResponseDict
+from .describe_extension_pack_associations_message import (
+    DescribeExtensionPackAssociationsMessage,
+    DescribeExtensionPackAssociationsMessageDict,
+)
+from .describe_extension_pack_associations_response import (
+    DescribeExtensionPackAssociationsResponse,
+    DescribeExtensionPackAssociationsResponseDict,
+)
+from .describe_fleet_advisor_collectors_request import (
+    DescribeFleetAdvisorCollectorsRequest,
+    DescribeFleetAdvisorCollectorsRequestDict,
+)
+from .describe_fleet_advisor_collectors_response import (
+    DescribeFleetAdvisorCollectorsResponse,
+    DescribeFleetAdvisorCollectorsResponseDict,
+)
+from .describe_fleet_advisor_databases_request import (
+    DescribeFleetAdvisorDatabasesRequest,
+    DescribeFleetAdvisorDatabasesRequestDict,
+)
+from .describe_fleet_advisor_databases_response import (
+    DescribeFleetAdvisorDatabasesResponse,
+    DescribeFleetAdvisorDatabasesResponseDict,
+)
+from .describe_fleet_advisor_lsa_analysis_request import (
+    DescribeFleetAdvisorLsaAnalysisRequest,
+    DescribeFleetAdvisorLsaAnalysisRequestDict,
+)
+from .describe_fleet_advisor_lsa_analysis_response import (
+    DescribeFleetAdvisorLsaAnalysisResponse,
+    DescribeFleetAdvisorLsaAnalysisResponseDict,
+)
+from .describe_fleet_advisor_schema_object_summary_request import (
+    DescribeFleetAdvisorSchemaObjectSummaryRequest,
+    DescribeFleetAdvisorSchemaObjectSummaryRequestDict,
+)
+from .describe_fleet_advisor_schema_object_summary_response import (
+    DescribeFleetAdvisorSchemaObjectSummaryResponse,
+    DescribeFleetAdvisorSchemaObjectSummaryResponseDict,
+)
+from .describe_fleet_advisor_schemas_request import (
+    DescribeFleetAdvisorSchemasRequest,
+    DescribeFleetAdvisorSchemasRequestDict,
+)
+from .describe_fleet_advisor_schemas_response import (
+    DescribeFleetAdvisorSchemasResponse,
+    DescribeFleetAdvisorSchemasResponseDict,
+)
+from .describe_instance_profiles_message import DescribeInstanceProfilesMessage, DescribeInstanceProfilesMessageDict
+from .describe_instance_profiles_response import DescribeInstanceProfilesResponse, DescribeInstanceProfilesResponseDict
+from .describe_metadata_model_assessments_message import (
+    DescribeMetadataModelAssessmentsMessage,
+    DescribeMetadataModelAssessmentsMessageDict,
+)
+from .describe_metadata_model_assessments_response import (
+    DescribeMetadataModelAssessmentsResponse,
+    DescribeMetadataModelAssessmentsResponseDict,
+)
+from .describe_metadata_model_children_message import (
+    DescribeMetadataModelChildrenMessage,
+    DescribeMetadataModelChildrenMessageDict,
+)
+from .describe_metadata_model_children_response import (
+    DescribeMetadataModelChildrenResponse,
+    DescribeMetadataModelChildrenResponseDict,
+)
+from .describe_metadata_model_conversions_message import (
+    DescribeMetadataModelConversionsMessage,
+    DescribeMetadataModelConversionsMessageDict,
+)
+from .describe_metadata_model_conversions_response import (
+    DescribeMetadataModelConversionsResponse,
+    DescribeMetadataModelConversionsResponseDict,
+)
+from .describe_metadata_model_creations_message import (
+    DescribeMetadataModelCreationsMessage,
+    DescribeMetadataModelCreationsMessageDict,
+)
+from .describe_metadata_model_creations_response import (
+    DescribeMetadataModelCreationsResponse,
+    DescribeMetadataModelCreationsResponseDict,
+)
+from .describe_metadata_model_exports_as_script_message import (
+    DescribeMetadataModelExportsAsScriptMessage,
+    DescribeMetadataModelExportsAsScriptMessageDict,
+)
+from .describe_metadata_model_exports_as_script_response import (
+    DescribeMetadataModelExportsAsScriptResponse,
+    DescribeMetadataModelExportsAsScriptResponseDict,
+)
+from .describe_metadata_model_exports_to_target_message import (
+    DescribeMetadataModelExportsToTargetMessage,
+    DescribeMetadataModelExportsToTargetMessageDict,
+)
+from .describe_metadata_model_exports_to_target_response import (
+    DescribeMetadataModelExportsToTargetResponse,
+    DescribeMetadataModelExportsToTargetResponseDict,
+)
+from .describe_metadata_model_imports_message import (
+    DescribeMetadataModelImportsMessage,
+    DescribeMetadataModelImportsMessageDict,
+)
+from .describe_metadata_model_imports_response import (
+    DescribeMetadataModelImportsResponse,
+    DescribeMetadataModelImportsResponseDict,
+)
+from .describe_metadata_model_message import DescribeMetadataModelMessage, DescribeMetadataModelMessageDict
+from .describe_metadata_model_response import DescribeMetadataModelResponse, DescribeMetadataModelResponseDict
+from .describe_migration_projects_message import DescribeMigrationProjectsMessage, DescribeMigrationProjectsMessageDict
+from .describe_migration_projects_response import (
+    DescribeMigrationProjectsResponse,
+    DescribeMigrationProjectsResponseDict,
+)
+from .describe_orderable_replication_instances_message import (
+    DescribeOrderableReplicationInstancesMessage,
+    DescribeOrderableReplicationInstancesMessageDict,
+)
+from .describe_orderable_replication_instances_response import (
+    DescribeOrderableReplicationInstancesResponse,
+    DescribeOrderableReplicationInstancesResponseDict,
+)
+from .describe_pending_maintenance_actions_message import (
+    DescribePendingMaintenanceActionsMessage,
+    DescribePendingMaintenanceActionsMessageDict,
+)
+from .describe_pending_maintenance_actions_response import (
+    DescribePendingMaintenanceActionsResponse,
+    DescribePendingMaintenanceActionsResponseDict,
+)
+from .describe_recommendation_limitations_request import (
+    DescribeRecommendationLimitationsRequest,
+    DescribeRecommendationLimitationsRequestDict,
+)
+from .describe_recommendation_limitations_response import (
+    DescribeRecommendationLimitationsResponse,
+    DescribeRecommendationLimitationsResponseDict,
+)
+from .describe_recommendations_request import DescribeRecommendationsRequest, DescribeRecommendationsRequestDict
+from .describe_recommendations_response import DescribeRecommendationsResponse, DescribeRecommendationsResponseDict
+from .describe_refresh_schemas_status_message import (
+    DescribeRefreshSchemasStatusMessage,
+    DescribeRefreshSchemasStatusMessageDict,
+)
+from .describe_refresh_schemas_status_response import (
+    DescribeRefreshSchemasStatusResponse,
+    DescribeRefreshSchemasStatusResponseDict,
+)
+from .describe_replication_configs_message import (
+    DescribeReplicationConfigsMessage,
+    DescribeReplicationConfigsMessageDict,
+)
+from .describe_replication_configs_response import (
+    DescribeReplicationConfigsResponse,
+    DescribeReplicationConfigsResponseDict,
+)
+from .describe_replication_instance_task_logs_message import (
+    DescribeReplicationInstanceTaskLogsMessage,
+    DescribeReplicationInstanceTaskLogsMessageDict,
+)
+from .describe_replication_instance_task_logs_response import (
+    DescribeReplicationInstanceTaskLogsResponse,
+    DescribeReplicationInstanceTaskLogsResponseDict,
+)
+from .describe_replication_instances_message import (
+    DescribeReplicationInstancesMessage,
+    DescribeReplicationInstancesMessageDict,
+)
+from .describe_replication_instances_response import (
+    DescribeReplicationInstancesResponse,
+    DescribeReplicationInstancesResponseDict,
+)
+from .describe_replication_subnet_groups_message import (
+    DescribeReplicationSubnetGroupsMessage,
+    DescribeReplicationSubnetGroupsMessageDict,
+)
+from .describe_replication_subnet_groups_response import (
+    DescribeReplicationSubnetGroupsResponse,
+    DescribeReplicationSubnetGroupsResponseDict,
+)
+from .describe_replication_table_statistics_message import (
+    DescribeReplicationTableStatisticsMessage,
+    DescribeReplicationTableStatisticsMessageDict,
+)
+from .describe_replication_table_statistics_response import (
+    DescribeReplicationTableStatisticsResponse,
+    DescribeReplicationTableStatisticsResponseDict,
+)
+from .describe_replication_task_assessment_results_message import (
+    DescribeReplicationTaskAssessmentResultsMessage,
+    DescribeReplicationTaskAssessmentResultsMessageDict,
+)
+from .describe_replication_task_assessment_results_response import (
+    DescribeReplicationTaskAssessmentResultsResponse,
+    DescribeReplicationTaskAssessmentResultsResponseDict,
+)
+from .describe_replication_task_assessment_runs_message import (
+    DescribeReplicationTaskAssessmentRunsMessage,
+    DescribeReplicationTaskAssessmentRunsMessageDict,
+)
+from .describe_replication_task_assessment_runs_response import (
+    DescribeReplicationTaskAssessmentRunsResponse,
+    DescribeReplicationTaskAssessmentRunsResponseDict,
+)
+from .describe_replication_task_individual_assessments_message import (
+    DescribeReplicationTaskIndividualAssessmentsMessage,
+    DescribeReplicationTaskIndividualAssessmentsMessageDict,
+)
+from .describe_replication_task_individual_assessments_response import (
+    DescribeReplicationTaskIndividualAssessmentsResponse,
+    DescribeReplicationTaskIndividualAssessmentsResponseDict,
+)
+from .describe_replication_tasks_message import DescribeReplicationTasksMessage, DescribeReplicationTasksMessageDict
+from .describe_replication_tasks_response import DescribeReplicationTasksResponse, DescribeReplicationTasksResponseDict
+from .describe_replications_message import DescribeReplicationsMessage, DescribeReplicationsMessageDict
+from .describe_replications_response import DescribeReplicationsResponse, DescribeReplicationsResponseDict
+from .describe_schemas_message import DescribeSchemasMessage, DescribeSchemasMessageDict
+from .describe_schemas_response import DescribeSchemasResponse, DescribeSchemasResponseDict
+from .describe_table_statistics_message import DescribeTableStatisticsMessage, DescribeTableStatisticsMessageDict
+from .describe_table_statistics_response import DescribeTableStatisticsResponse, DescribeTableStatisticsResponseDict
+from .dms_transfer_settings import DmsTransferSettings, DmsTransferSettingsDict
+from .doc_db_data_provider_settings import DocDbDataProviderSettings, DocDbDataProviderSettingsDict
+from .doc_db_settings import DocDbSettings, DocDbSettingsDict
+from .dynamo_db_settings import DynamoDbSettings, DynamoDbSettingsDict
+from .elasticsearch_settings import ElasticsearchSettings, ElasticsearchSettingsDict
+from .endpoint import Endpoint, EndpointDict
+from .endpoint_setting import EndpointSetting, EndpointSettingDict
+from .engine_version import EngineVersion, EngineVersionDict
+from .error_details import ErrorDetails, ErrorDetailsDict
+from .event import Event, EventDict
+from .event_category_group import EventCategoryGroup, EventCategoryGroupDict
+from .event_subscription import EventSubscription, EventSubscriptionDict
+from .export_metadata_model_assessment_message import (
+    ExportMetadataModelAssessmentMessage,
+    ExportMetadataModelAssessmentMessageDict,
+)
+from .export_metadata_model_assessment_response import (
+    ExportMetadataModelAssessmentResponse,
+    ExportMetadataModelAssessmentResponseDict,
+)
+from .export_metadata_model_assessment_result_entry import (
+    ExportMetadataModelAssessmentResultEntry,
+    ExportMetadataModelAssessmentResultEntryDict,
+)
+from .export_sql_details import ExportSqlDetails, ExportSqlDetailsDict
+from .failed_dependency_fault import FailedDependencyFault, FailedDependencyFaultDict
+from .failed_dependency_fault_error import FailedDependencyFaultError, FailedDependencyFaultErrorDict
+from .filter import Filter, FilterDict
+from .fleet_advisor_lsa_analysis_response import FleetAdvisorLsaAnalysisResponse, FleetAdvisorLsaAnalysisResponseDict
+from .fleet_advisor_schema_object_response import FleetAdvisorSchemaObjectResponse, FleetAdvisorSchemaObjectResponseDict
+from .gcp_my_sql_settings import GcpMySqlSettings, GcpMySqlSettingsDict
+from .get_target_selection_rules_message import GetTargetSelectionRulesMessage, GetTargetSelectionRulesMessageDict
+from .get_target_selection_rules_response import GetTargetSelectionRulesResponse, GetTargetSelectionRulesResponseDict
+from .ibm_db2_luw_data_provider_settings import IbmDb2LuwDataProviderSettings, IbmDb2LuwDataProviderSettingsDict
+from .ibm_db2_settings import IbmDb2Settings, IbmDb2SettingsDict
+from .ibm_db2_zos_data_provider_settings import IbmDb2ZOsDataProviderSettings, IbmDb2ZOsDataProviderSettingsDict
+from .import_certificate_message import ImportCertificateMessage, ImportCertificateMessageDict
+from .import_certificate_response import ImportCertificateResponse, ImportCertificateResponseDict
+from .instance_profile import InstanceProfile, InstanceProfileDict
+from .invalid_certificate_fault import InvalidCertificateFault, InvalidCertificateFaultDict
+from .invalid_certificate_fault_error import InvalidCertificateFaultError, InvalidCertificateFaultErrorDict
+from .invalid_resource_state_fault import InvalidResourceStateFault, InvalidResourceStateFaultDict
+from .invalid_resource_state_fault_error import InvalidResourceStateFaultError, InvalidResourceStateFaultErrorDict
+from .inventory_data import InventoryData, InventoryDataDict
+from .kafka_settings import KafkaSettings, KafkaSettingsDict
+from .kerberos_authentication_settings import KerberosAuthenticationSettings, KerberosAuthenticationSettingsDict
+from .kinesis_settings import KinesisSettings, KinesisSettingsDict
+from .kms_access_denied_fault import KmsAccessDeniedFault, KmsAccessDeniedFaultDict
+from .kms_access_denied_fault_error import KmsAccessDeniedFaultError, KmsAccessDeniedFaultErrorDict
+from .lakehouse_settings import LakehouseSettings, LakehouseSettingsDict
+from .limitation import Limitation, LimitationDict
+from .list_tags_for_resource_message import ListTagsForResourceMessage, ListTagsForResourceMessageDict
+from .list_tags_for_resource_response import ListTagsForResourceResponse, ListTagsForResourceResponseDict
+from .maria_db_data_provider_settings import MariaDbDataProviderSettings, MariaDbDataProviderSettingsDict
+from .metadata_model_properties import MetadataModelProperties, MetadataModelPropertiesDict
+from .metadata_model_reference import MetadataModelReference, MetadataModelReferenceDict
+from .microsoft_sql_server_data_provider_settings import (
+    MicrosoftSqlServerDataProviderSettings,
+    MicrosoftSqlServerDataProviderSettingsDict,
+)
+from .microsoft_sql_server_settings import MicrosoftSqlServerSettings, MicrosoftSqlServerSettingsDict
+from .migration_project import MigrationProject, MigrationProjectDict
+from .modify_conversion_configuration_message import (
+    ModifyConversionConfigurationMessage,
+    ModifyConversionConfigurationMessageDict,
+)
+from .modify_conversion_configuration_response import (
+    ModifyConversionConfigurationResponse,
+    ModifyConversionConfigurationResponseDict,
+)
+from .modify_data_migration_message import ModifyDataMigrationMessage, ModifyDataMigrationMessageDict
+from .modify_data_migration_response import ModifyDataMigrationResponse, ModifyDataMigrationResponseDict
+from .modify_data_provider_message import ModifyDataProviderMessage, ModifyDataProviderMessageDict
+from .modify_data_provider_response import ModifyDataProviderResponse, ModifyDataProviderResponseDict
+from .modify_endpoint_message import ModifyEndpointMessage, ModifyEndpointMessageDict
+from .modify_endpoint_response import ModifyEndpointResponse, ModifyEndpointResponseDict
+from .modify_event_subscription_message import ModifyEventSubscriptionMessage, ModifyEventSubscriptionMessageDict
+from .modify_event_subscription_response import ModifyEventSubscriptionResponse, ModifyEventSubscriptionResponseDict
+from .modify_instance_profile_message import ModifyInstanceProfileMessage, ModifyInstanceProfileMessageDict
+from .modify_instance_profile_response import ModifyInstanceProfileResponse, ModifyInstanceProfileResponseDict
+from .modify_migration_project_message import ModifyMigrationProjectMessage, ModifyMigrationProjectMessageDict
+from .modify_migration_project_response import ModifyMigrationProjectResponse, ModifyMigrationProjectResponseDict
+from .modify_replication_config_message import ModifyReplicationConfigMessage, ModifyReplicationConfigMessageDict
+from .modify_replication_config_response import ModifyReplicationConfigResponse, ModifyReplicationConfigResponseDict
+from .modify_replication_instance_message import ModifyReplicationInstanceMessage, ModifyReplicationInstanceMessageDict
+from .modify_replication_instance_response import (
+    ModifyReplicationInstanceResponse,
+    ModifyReplicationInstanceResponseDict,
+)
+from .modify_replication_subnet_group_message import (
+    ModifyReplicationSubnetGroupMessage,
+    ModifyReplicationSubnetGroupMessageDict,
+)
+from .modify_replication_subnet_group_response import (
+    ModifyReplicationSubnetGroupResponse,
+    ModifyReplicationSubnetGroupResponseDict,
+)
+from .modify_replication_task_message import ModifyReplicationTaskMessage, ModifyReplicationTaskMessageDict
+from .modify_replication_task_response import ModifyReplicationTaskResponse, ModifyReplicationTaskResponseDict
+from .mongo_db_data_provider_settings import MongoDbDataProviderSettings, MongoDbDataProviderSettingsDict
+from .mongo_db_settings import MongoDbSettings, MongoDbSettingsDict
+from .move_replication_task_message import MoveReplicationTaskMessage, MoveReplicationTaskMessageDict
+from .move_replication_task_response import MoveReplicationTaskResponse, MoveReplicationTaskResponseDict
+from .my_sql_data_provider_settings import MySqlDataProviderSettings, MySqlDataProviderSettingsDict
+from .my_sql_settings import MySqlSettings, MySqlSettingsDict
+from .neptune_settings import NeptuneSettings, NeptuneSettingsDict
+from .oracle_data_provider_settings import OracleDataProviderSettings, OracleDataProviderSettingsDict
+from .oracle_settings import OracleSettings, OracleSettingsDict
+from .orderable_replication_instance import OrderableReplicationInstance, OrderableReplicationInstanceDict
+from .pending_maintenance_action import PendingMaintenanceAction, PendingMaintenanceActionDict
+from .postgre_sql_data_provider_settings import PostgreSqlDataProviderSettings, PostgreSqlDataProviderSettingsDict
+from .postgre_sql_settings import PostgreSqlSettings, PostgreSqlSettingsDict
+from .premigration_assessment_status import PremigrationAssessmentStatus, PremigrationAssessmentStatusDict
+from .processed_object import ProcessedObject, ProcessedObjectDict
+from .progress import Progress, ProgressDict
+from .provision_data import ProvisionData, ProvisionDataDict
+from .rds_configuration import RdsConfiguration, RdsConfigurationDict
+from .rds_recommendation import RdsRecommendation, RdsRecommendationDict
+from .rds_requirements import RdsRequirements, RdsRequirementsDict
+from .reboot_replication_instance_message import RebootReplicationInstanceMessage, RebootReplicationInstanceMessageDict
+from .reboot_replication_instance_response import (
+    RebootReplicationInstanceResponse,
+    RebootReplicationInstanceResponseDict,
+)
+from .recommendation import Recommendation, RecommendationDict
+from .recommendation_data import RecommendationData, RecommendationDataDict
+from .recommendation_settings import RecommendationSettings, RecommendationSettingsDict
+from .redis_settings import RedisSettings, RedisSettingsDict
+from .redshift_data_provider_settings import RedshiftDataProviderSettings, RedshiftDataProviderSettingsDict
+from .redshift_settings import RedshiftSettings, RedshiftSettingsDict
+from .refresh_schemas_message import RefreshSchemasMessage, RefreshSchemasMessageDict
+from .refresh_schemas_response import RefreshSchemasResponse, RefreshSchemasResponseDict
+from .refresh_schemas_status import RefreshSchemasStatus, RefreshSchemasStatusDict
+from .reload_replication_tables_message import ReloadReplicationTablesMessage, ReloadReplicationTablesMessageDict
+from .reload_replication_tables_response import ReloadReplicationTablesResponse, ReloadReplicationTablesResponseDict
+from .reload_tables_message import ReloadTablesMessage, ReloadTablesMessageDict
+from .reload_tables_message_aws_database_migration_service_operations_api import (
+    ReloadTablesMessageAwsDatabaseMigrationServiceOperationsApi,
+    ReloadTablesMessageAwsDatabaseMigrationServiceOperationsApiDict,
+)
+from .reload_tables_response import ReloadTablesResponse, ReloadTablesResponseDict
+from .remove_tags_from_resource_message import RemoveTagsFromResourceMessage, RemoveTagsFromResourceMessageDict
+from .replication import Replication, ReplicationDict
+from .replication_config import ReplicationConfig, ReplicationConfigDict
+from .replication_instance import ReplicationInstance, ReplicationInstanceDict
+from .replication_instance_task_log import ReplicationInstanceTaskLog, ReplicationInstanceTaskLogDict
+from .replication_pending_modified_values import ReplicationPendingModifiedValues, ReplicationPendingModifiedValuesDict
+from .replication_stats import ReplicationStats, ReplicationStatsDict
+from .replication_subnet_group import ReplicationSubnetGroup, ReplicationSubnetGroupDict
+from .replication_task import ReplicationTask, ReplicationTaskDict
+from .replication_task_assessment_result import ReplicationTaskAssessmentResult, ReplicationTaskAssessmentResultDict
+from .replication_task_assessment_run import ReplicationTaskAssessmentRun, ReplicationTaskAssessmentRunDict
+from .replication_task_assessment_run_progress import (
+    ReplicationTaskAssessmentRunProgress,
+    ReplicationTaskAssessmentRunProgressDict,
+)
+from .replication_task_assessment_run_result_statistic import (
+    ReplicationTaskAssessmentRunResultStatistic,
+    ReplicationTaskAssessmentRunResultStatisticDict,
+)
+from .replication_task_individual_assessment import (
+    ReplicationTaskIndividualAssessment,
+    ReplicationTaskIndividualAssessmentDict,
+)
+from .replication_task_stats import ReplicationTaskStats, ReplicationTaskStatsDict
+from .resource_not_found_fault import ResourceNotFoundFault, ResourceNotFoundFaultDict
+from .resource_not_found_fault_error import ResourceNotFoundFaultError, ResourceNotFoundFaultErrorDict
+from .resource_pending_maintenance_actions import (
+    ResourcePendingMaintenanceActions,
+    ResourcePendingMaintenanceActionsDict,
+)
+from .run_fleet_advisor_lsa_analysis_response import (
+    RunFleetAdvisorLsaAnalysisResponse,
+    RunFleetAdvisorLsaAnalysisResponseDict,
+)
+from .s3_settings import S3Settings, S3SettingsDict
+from .sc_application_attributes import ScApplicationAttributes, ScApplicationAttributesDict
+from .schema_conversion_request import SchemaConversionRequest, SchemaConversionRequestDict
+from .schema_response import SchemaResponse, SchemaResponseDict
+from .schema_short_info_response import SchemaShortInfoResponse, SchemaShortInfoResponseDict
+from .server_short_info_response import ServerShortInfoResponse, ServerShortInfoResponseDict
+from .source_data_setting import SourceDataSetting, SourceDataSettingDict
+from .start_data_migration_message import StartDataMigrationMessage, StartDataMigrationMessageDict
+from .start_data_migration_response import StartDataMigrationResponse, StartDataMigrationResponseDict
+from .start_extension_pack_association_message import (
+    StartExtensionPackAssociationMessage,
+    StartExtensionPackAssociationMessageDict,
+)
+from .start_extension_pack_association_response import (
+    StartExtensionPackAssociationResponse,
+    StartExtensionPackAssociationResponseDict,
+)
+from .start_metadata_model_assessment_message import (
+    StartMetadataModelAssessmentMessage,
+    StartMetadataModelAssessmentMessageDict,
+)
+from .start_metadata_model_assessment_response import (
+    StartMetadataModelAssessmentResponse,
+    StartMetadataModelAssessmentResponseDict,
+)
+from .start_metadata_model_conversion_message import (
+    StartMetadataModelConversionMessage,
+    StartMetadataModelConversionMessageDict,
+)
+from .start_metadata_model_conversion_response import (
+    StartMetadataModelConversionResponse,
+    StartMetadataModelConversionResponseDict,
+)
+from .start_metadata_model_creation_message import (
+    StartMetadataModelCreationMessage,
+    StartMetadataModelCreationMessageDict,
+)
+from .start_metadata_model_creation_response import (
+    StartMetadataModelCreationResponse,
+    StartMetadataModelCreationResponseDict,
+)
+from .start_metadata_model_export_as_script_message import (
+    StartMetadataModelExportAsScriptMessage,
+    StartMetadataModelExportAsScriptMessageDict,
+)
+from .start_metadata_model_export_as_script_response import (
+    StartMetadataModelExportAsScriptResponse,
+    StartMetadataModelExportAsScriptResponseDict,
+)
+from .start_metadata_model_export_to_target_message import (
+    StartMetadataModelExportToTargetMessage,
+    StartMetadataModelExportToTargetMessageDict,
+)
+from .start_metadata_model_export_to_target_response import (
+    StartMetadataModelExportToTargetResponse,
+    StartMetadataModelExportToTargetResponseDict,
+)
+from .start_metadata_model_import_message import StartMetadataModelImportMessage, StartMetadataModelImportMessageDict
+from .start_metadata_model_import_response import StartMetadataModelImportResponse, StartMetadataModelImportResponseDict
+from .start_recommendations_request import StartRecommendationsRequest, StartRecommendationsRequestDict
+from .start_recommendations_request_entry import StartRecommendationsRequestEntry, StartRecommendationsRequestEntryDict
+from .start_replication_message import StartReplicationMessage, StartReplicationMessageDict
+from .start_replication_response import StartReplicationResponse, StartReplicationResponseDict
+from .start_replication_task_assessment_message import (
+    StartReplicationTaskAssessmentMessage,
+    StartReplicationTaskAssessmentMessageDict,
+)
+from .start_replication_task_assessment_response import (
+    StartReplicationTaskAssessmentResponse,
+    StartReplicationTaskAssessmentResponseDict,
+)
+from .start_replication_task_assessment_run_message import (
+    StartReplicationTaskAssessmentRunMessage,
+    StartReplicationTaskAssessmentRunMessageDict,
+)
+from .start_replication_task_assessment_run_response import (
+    StartReplicationTaskAssessmentRunResponse,
+    StartReplicationTaskAssessmentRunResponseDict,
+)
+from .start_replication_task_message import StartReplicationTaskMessage, StartReplicationTaskMessageDict
+from .start_replication_task_response import StartReplicationTaskResponse, StartReplicationTaskResponseDict
+from .statement_properties import StatementProperties, StatementPropertiesDict
+from .stop_data_migration_message import StopDataMigrationMessage, StopDataMigrationMessageDict
+from .stop_data_migration_response import StopDataMigrationResponse, StopDataMigrationResponseDict
+from .stop_replication_message import StopReplicationMessage, StopReplicationMessageDict
+from .stop_replication_response import StopReplicationResponse, StopReplicationResponseDict
+from .stop_replication_task_message import StopReplicationTaskMessage, StopReplicationTaskMessageDict
+from .stop_replication_task_response import StopReplicationTaskResponse, StopReplicationTaskResponseDict
+from .subnet import Subnet, SubnetDict
+from .supported_endpoint_type import SupportedEndpointType, SupportedEndpointTypeDict
+from .sybase_ase_data_provider_settings import SybaseAseDataProviderSettings, SybaseAseDataProviderSettingsDict
+from .sybase_settings import SybaseSettings, SybaseSettingsDict
+from .table_statistics import TableStatistics, TableStatisticsDict
+from .table_to_reload import TableToReload, TableToReloadDict
+from .tag_model import TagModel, TagModelDict
+from .target_data_setting import TargetDataSetting, TargetDataSettingDict
+from .test_connection_message import TestConnectionMessage, TestConnectionMessageDict
+from .test_connection_response import TestConnectionResponse, TestConnectionResponseDict
+from .timestream_settings import TimestreamSettings, TimestreamSettingsDict
+from .update_subscriptions_to_event_bridge_message import (
+    UpdateSubscriptionsToEventBridgeMessage,
+    UpdateSubscriptionsToEventBridgeMessageDict,
+)
+from .update_subscriptions_to_event_bridge_response import (
+    UpdateSubscriptionsToEventBridgeResponse,
+    UpdateSubscriptionsToEventBridgeResponseDict,
+)
+from .vpc_security_group_membership import VpcSecurityGroupMembership, VpcSecurityGroupMembershipDict
+
+__all__ = [
+    "enums",
+    "AccessDeniedFault",
+    "AccessDeniedFaultDict",
+    "AccessDeniedFaultError",
+    "AccessDeniedFaultErrorDict",
+    "AccountQuota",
+    "AccountQuotaDict",
+    "AddTagsToResourceMessage",
+    "AddTagsToResourceMessageDict",
+    "ApplyPendingMaintenanceActionMessage",
+    "ApplyPendingMaintenanceActionMessageDict",
+    "ApplyPendingMaintenanceActionResponse",
+    "ApplyPendingMaintenanceActionResponseDict",
+    "AvailabilityZone",
+    "AvailabilityZoneDict",
+    "BatchStartRecommendationsErrorEntry",
+    "BatchStartRecommendationsErrorEntryDict",
+    "BatchStartRecommendationsRequest",
+    "BatchStartRecommendationsRequestDict",
+    "BatchStartRecommendationsResponse",
+    "BatchStartRecommendationsResponseDict",
+    "CancelMetadataModelConversionMessage",
+    "CancelMetadataModelConversionMessageDict",
+    "CancelMetadataModelConversionResponse",
+    "CancelMetadataModelConversionResponseDict",
+    "CancelMetadataModelCreationMessage",
+    "CancelMetadataModelCreationMessageDict",
+    "CancelMetadataModelCreationResponse",
+    "CancelMetadataModelCreationResponseDict",
+    "CancelReplicationTaskAssessmentRunMessage",
+    "CancelReplicationTaskAssessmentRunMessageDict",
+    "CancelReplicationTaskAssessmentRunResponse",
+    "CancelReplicationTaskAssessmentRunResponseDict",
+    "Certificate",
+    "CertificateDict",
+    "CollectorHealthCheck",
+    "CollectorHealthCheckDict",
+    "CollectorNotFoundFault",
+    "CollectorNotFoundFaultDict",
+    "CollectorNotFoundFaultError",
+    "CollectorNotFoundFaultErrorDict",
+    "CollectorResponse",
+    "CollectorResponseDict",
+    "CollectorShortInfoResponse",
+    "CollectorShortInfoResponseDict",
+    "ComputeConfig",
+    "ComputeConfigDict",
+    "Connection",
+    "ConnectionDict",
+    "CreateDataMigrationMessage",
+    "CreateDataMigrationMessageDict",
+    "CreateDataMigrationResponse",
+    "CreateDataMigrationResponseDict",
+    "CreateDataProviderMessage",
+    "CreateDataProviderMessageDict",
+    "CreateDataProviderResponse",
+    "CreateDataProviderResponseDict",
+    "CreateEndpointMessage",
+    "CreateEndpointMessageDict",
+    "CreateEndpointResponse",
+    "CreateEndpointResponseDict",
+    "CreateEventSubscriptionMessage",
+    "CreateEventSubscriptionMessageDict",
+    "CreateEventSubscriptionResponse",
+    "CreateEventSubscriptionResponseDict",
+    "CreateFleetAdvisorCollectorRequest",
+    "CreateFleetAdvisorCollectorRequestDict",
+    "CreateFleetAdvisorCollectorResponse",
+    "CreateFleetAdvisorCollectorResponseDict",
+    "CreateInstanceProfileMessage",
+    "CreateInstanceProfileMessageDict",
+    "CreateInstanceProfileResponse",
+    "CreateInstanceProfileResponseDict",
+    "CreateMigrationProjectMessage",
+    "CreateMigrationProjectMessageDict",
+    "CreateMigrationProjectResponse",
+    "CreateMigrationProjectResponseDict",
+    "CreateReplicationConfigMessage",
+    "CreateReplicationConfigMessageDict",
+    "CreateReplicationConfigResponse",
+    "CreateReplicationConfigResponseDict",
+    "CreateReplicationInstanceMessage",
+    "CreateReplicationInstanceMessageDict",
+    "CreateReplicationInstanceResponse",
+    "CreateReplicationInstanceResponseDict",
+    "CreateReplicationSubnetGroupMessage",
+    "CreateReplicationSubnetGroupMessageDict",
+    "CreateReplicationSubnetGroupResponse",
+    "CreateReplicationSubnetGroupResponseDict",
+    "CreateReplicationTaskMessage",
+    "CreateReplicationTaskMessageDict",
+    "CreateReplicationTaskResponse",
+    "CreateReplicationTaskResponseDict",
+    "DataMigration",
+    "DataMigrationDict",
+    "DataMigrationSettings",
+    "DataMigrationSettingsDict",
+    "DataMigrationStatistics",
+    "DataMigrationStatisticsDict",
+    "DataProvider",
+    "DataProviderDescriptor",
+    "DataProviderDescriptorDefinition",
+    "DataProviderDescriptorDefinitionDict",
+    "DataProviderDescriptorDict",
+    "DataProviderDict",
+    "DataProviderSettings",
+    "DataProviderSettingsDict",
+    "DatabaseInstanceSoftwareDetailsResponse",
+    "DatabaseInstanceSoftwareDetailsResponseDict",
+    "DatabaseResponse",
+    "DatabaseResponseDict",
+    "DatabaseShortInfoResponse",
+    "DatabaseShortInfoResponseDict",
+    "DefaultErrorDetails",
+    "DefaultErrorDetailsDict",
+    "DeleteCertificateMessage",
+    "DeleteCertificateMessageDict",
+    "DeleteCertificateResponse",
+    "DeleteCertificateResponseDict",
+    "DeleteCollectorRequest",
+    "DeleteCollectorRequestDict",
+    "DeleteConnectionMessage",
+    "DeleteConnectionMessageDict",
+    "DeleteConnectionResponse",
+    "DeleteConnectionResponseDict",
+    "DeleteDataMigrationMessage",
+    "DeleteDataMigrationMessageDict",
+    "DeleteDataMigrationResponse",
+    "DeleteDataMigrationResponseDict",
+    "DeleteDataProviderMessage",
+    "DeleteDataProviderMessageDict",
+    "DeleteDataProviderResponse",
+    "DeleteDataProviderResponseDict",
+    "DeleteEndpointMessage",
+    "DeleteEndpointMessageDict",
+    "DeleteEndpointResponse",
+    "DeleteEndpointResponseDict",
+    "DeleteEventSubscriptionMessage",
+    "DeleteEventSubscriptionMessageDict",
+    "DeleteEventSubscriptionResponse",
+    "DeleteEventSubscriptionResponseDict",
+    "DeleteFleetAdvisorDatabasesRequest",
+    "DeleteFleetAdvisorDatabasesRequestDict",
+    "DeleteFleetAdvisorDatabasesResponse",
+    "DeleteFleetAdvisorDatabasesResponseDict",
+    "DeleteInstanceProfileMessage",
+    "DeleteInstanceProfileMessageDict",
+    "DeleteInstanceProfileResponse",
+    "DeleteInstanceProfileResponseDict",
+    "DeleteMigrationProjectMessage",
+    "DeleteMigrationProjectMessageDict",
+    "DeleteMigrationProjectResponse",
+    "DeleteMigrationProjectResponseDict",
+    "DeleteReplicationConfigMessage",
+    "DeleteReplicationConfigMessageDict",
+    "DeleteReplicationConfigResponse",
+    "DeleteReplicationConfigResponseDict",
+    "DeleteReplicationInstanceMessage",
+    "DeleteReplicationInstanceMessageDict",
+    "DeleteReplicationInstanceResponse",
+    "DeleteReplicationInstanceResponseDict",
+    "DeleteReplicationSubnetGroupMessage",
+    "DeleteReplicationSubnetGroupMessageDict",
+    "DeleteReplicationTaskAssessmentRunMessage",
+    "DeleteReplicationTaskAssessmentRunMessageDict",
+    "DeleteReplicationTaskAssessmentRunResponse",
+    "DeleteReplicationTaskAssessmentRunResponseDict",
+    "DeleteReplicationTaskMessage",
+    "DeleteReplicationTaskMessageDict",
+    "DeleteReplicationTaskResponse",
+    "DeleteReplicationTaskResponseDict",
+    "DescribeAccountAttributesResponse",
+    "DescribeAccountAttributesResponseDict",
+    "DescribeApplicableIndividualAssessmentsMessage",
+    "DescribeApplicableIndividualAssessmentsMessageDict",
+    "DescribeApplicableIndividualAssessmentsResponse",
+    "DescribeApplicableIndividualAssessmentsResponseDict",
+    "DescribeCertificatesMessage",
+    "DescribeCertificatesMessageDict",
+    "DescribeCertificatesResponse",
+    "DescribeCertificatesResponseDict",
+    "DescribeConnectionsMessage",
+    "DescribeConnectionsMessageDict",
+    "DescribeConnectionsResponse",
+    "DescribeConnectionsResponseDict",
+    "DescribeConversionConfigurationMessage",
+    "DescribeConversionConfigurationMessageDict",
+    "DescribeConversionConfigurationResponse",
+    "DescribeConversionConfigurationResponseDict",
+    "DescribeDataMigrationsMessage",
+    "DescribeDataMigrationsMessageDict",
+    "DescribeDataMigrationsResponse",
+    "DescribeDataMigrationsResponseDict",
+    "DescribeDataProvidersMessage",
+    "DescribeDataProvidersMessageDict",
+    "DescribeDataProvidersResponse",
+    "DescribeDataProvidersResponseDict",
+    "DescribeEndpointSettingsMessage",
+    "DescribeEndpointSettingsMessageDict",
+    "DescribeEndpointSettingsResponse",
+    "DescribeEndpointSettingsResponseDict",
+    "DescribeEndpointTypesMessage",
+    "DescribeEndpointTypesMessageDict",
+    "DescribeEndpointTypesResponse",
+    "DescribeEndpointTypesResponseDict",
+    "DescribeEndpointsMessage",
+    "DescribeEndpointsMessageDict",
+    "DescribeEndpointsResponse",
+    "DescribeEndpointsResponseDict",
+    "DescribeEngineVersionsMessage",
+    "DescribeEngineVersionsMessageDict",
+    "DescribeEngineVersionsResponse",
+    "DescribeEngineVersionsResponseDict",
+    "DescribeEventCategoriesMessage",
+    "DescribeEventCategoriesMessageDict",
+    "DescribeEventCategoriesResponse",
+    "DescribeEventCategoriesResponseDict",
+    "DescribeEventSubscriptionsMessage",
+    "DescribeEventSubscriptionsMessageDict",
+    "DescribeEventSubscriptionsResponse",
+    "DescribeEventSubscriptionsResponseDict",
+    "DescribeEventsMessage",
+    "DescribeEventsMessageDict",
+    "DescribeEventsResponse",
+    "DescribeEventsResponseDict",
+    "DescribeExtensionPackAssociationsMessage",
+    "DescribeExtensionPackAssociationsMessageDict",
+    "DescribeExtensionPackAssociationsResponse",
+    "DescribeExtensionPackAssociationsResponseDict",
+    "DescribeFleetAdvisorCollectorsRequest",
+    "DescribeFleetAdvisorCollectorsRequestDict",
+    "DescribeFleetAdvisorCollectorsResponse",
+    "DescribeFleetAdvisorCollectorsResponseDict",
+    "DescribeFleetAdvisorDatabasesRequest",
+    "DescribeFleetAdvisorDatabasesRequestDict",
+    "DescribeFleetAdvisorDatabasesResponse",
+    "DescribeFleetAdvisorDatabasesResponseDict",
+    "DescribeFleetAdvisorLsaAnalysisRequest",
+    "DescribeFleetAdvisorLsaAnalysisRequestDict",
+    "DescribeFleetAdvisorLsaAnalysisResponse",
+    "DescribeFleetAdvisorLsaAnalysisResponseDict",
+    "DescribeFleetAdvisorSchemaObjectSummaryRequest",
+    "DescribeFleetAdvisorSchemaObjectSummaryRequestDict",
+    "DescribeFleetAdvisorSchemaObjectSummaryResponse",
+    "DescribeFleetAdvisorSchemaObjectSummaryResponseDict",
+    "DescribeFleetAdvisorSchemasRequest",
+    "DescribeFleetAdvisorSchemasRequestDict",
+    "DescribeFleetAdvisorSchemasResponse",
+    "DescribeFleetAdvisorSchemasResponseDict",
+    "DescribeInstanceProfilesMessage",
+    "DescribeInstanceProfilesMessageDict",
+    "DescribeInstanceProfilesResponse",
+    "DescribeInstanceProfilesResponseDict",
+    "DescribeMetadataModelAssessmentsMessage",
+    "DescribeMetadataModelAssessmentsMessageDict",
+    "DescribeMetadataModelAssessmentsResponse",
+    "DescribeMetadataModelAssessmentsResponseDict",
+    "DescribeMetadataModelChildrenMessage",
+    "DescribeMetadataModelChildrenMessageDict",
+    "DescribeMetadataModelChildrenResponse",
+    "DescribeMetadataModelChildrenResponseDict",
+    "DescribeMetadataModelConversionsMessage",
+    "DescribeMetadataModelConversionsMessageDict",
+    "DescribeMetadataModelConversionsResponse",
+    "DescribeMetadataModelConversionsResponseDict",
+    "DescribeMetadataModelCreationsMessage",
+    "DescribeMetadataModelCreationsMessageDict",
+    "DescribeMetadataModelCreationsResponse",
+    "DescribeMetadataModelCreationsResponseDict",
+    "DescribeMetadataModelExportsAsScriptMessage",
+    "DescribeMetadataModelExportsAsScriptMessageDict",
+    "DescribeMetadataModelExportsAsScriptResponse",
+    "DescribeMetadataModelExportsAsScriptResponseDict",
+    "DescribeMetadataModelExportsToTargetMessage",
+    "DescribeMetadataModelExportsToTargetMessageDict",
+    "DescribeMetadataModelExportsToTargetResponse",
+    "DescribeMetadataModelExportsToTargetResponseDict",
+    "DescribeMetadataModelImportsMessage",
+    "DescribeMetadataModelImportsMessageDict",
+    "DescribeMetadataModelImportsResponse",
+    "DescribeMetadataModelImportsResponseDict",
+    "DescribeMetadataModelMessage",
+    "DescribeMetadataModelMessageDict",
+    "DescribeMetadataModelResponse",
+    "DescribeMetadataModelResponseDict",
+    "DescribeMigrationProjectsMessage",
+    "DescribeMigrationProjectsMessageDict",
+    "DescribeMigrationProjectsResponse",
+    "DescribeMigrationProjectsResponseDict",
+    "DescribeOrderableReplicationInstancesMessage",
+    "DescribeOrderableReplicationInstancesMessageDict",
+    "DescribeOrderableReplicationInstancesResponse",
+    "DescribeOrderableReplicationInstancesResponseDict",
+    "DescribePendingMaintenanceActionsMessage",
+    "DescribePendingMaintenanceActionsMessageDict",
+    "DescribePendingMaintenanceActionsResponse",
+    "DescribePendingMaintenanceActionsResponseDict",
+    "DescribeRecommendationLimitationsRequest",
+    "DescribeRecommendationLimitationsRequestDict",
+    "DescribeRecommendationLimitationsResponse",
+    "DescribeRecommendationLimitationsResponseDict",
+    "DescribeRecommendationsRequest",
+    "DescribeRecommendationsRequestDict",
+    "DescribeRecommendationsResponse",
+    "DescribeRecommendationsResponseDict",
+    "DescribeRefreshSchemasStatusMessage",
+    "DescribeRefreshSchemasStatusMessageDict",
+    "DescribeRefreshSchemasStatusResponse",
+    "DescribeRefreshSchemasStatusResponseDict",
+    "DescribeReplicationConfigsMessage",
+    "DescribeReplicationConfigsMessageDict",
+    "DescribeReplicationConfigsResponse",
+    "DescribeReplicationConfigsResponseDict",
+    "DescribeReplicationInstanceTaskLogsMessage",
+    "DescribeReplicationInstanceTaskLogsMessageDict",
+    "DescribeReplicationInstanceTaskLogsResponse",
+    "DescribeReplicationInstanceTaskLogsResponseDict",
+    "DescribeReplicationInstancesMessage",
+    "DescribeReplicationInstancesMessageDict",
+    "DescribeReplicationInstancesResponse",
+    "DescribeReplicationInstancesResponseDict",
+    "DescribeReplicationSubnetGroupsMessage",
+    "DescribeReplicationSubnetGroupsMessageDict",
+    "DescribeReplicationSubnetGroupsResponse",
+    "DescribeReplicationSubnetGroupsResponseDict",
+    "DescribeReplicationTableStatisticsMessage",
+    "DescribeReplicationTableStatisticsMessageDict",
+    "DescribeReplicationTableStatisticsResponse",
+    "DescribeReplicationTableStatisticsResponseDict",
+    "DescribeReplicationTaskAssessmentResultsMessage",
+    "DescribeReplicationTaskAssessmentResultsMessageDict",
+    "DescribeReplicationTaskAssessmentResultsResponse",
+    "DescribeReplicationTaskAssessmentResultsResponseDict",
+    "DescribeReplicationTaskAssessmentRunsMessage",
+    "DescribeReplicationTaskAssessmentRunsMessageDict",
+    "DescribeReplicationTaskAssessmentRunsResponse",
+    "DescribeReplicationTaskAssessmentRunsResponseDict",
+    "DescribeReplicationTaskIndividualAssessmentsMessage",
+    "DescribeReplicationTaskIndividualAssessmentsMessageDict",
+    "DescribeReplicationTaskIndividualAssessmentsResponse",
+    "DescribeReplicationTaskIndividualAssessmentsResponseDict",
+    "DescribeReplicationTasksMessage",
+    "DescribeReplicationTasksMessageDict",
+    "DescribeReplicationTasksResponse",
+    "DescribeReplicationTasksResponseDict",
+    "DescribeReplicationsMessage",
+    "DescribeReplicationsMessageDict",
+    "DescribeReplicationsResponse",
+    "DescribeReplicationsResponseDict",
+    "DescribeSchemasMessage",
+    "DescribeSchemasMessageDict",
+    "DescribeSchemasResponse",
+    "DescribeSchemasResponseDict",
+    "DescribeTableStatisticsMessage",
+    "DescribeTableStatisticsMessageDict",
+    "DescribeTableStatisticsResponse",
+    "DescribeTableStatisticsResponseDict",
+    "DmsTransferSettings",
+    "DmsTransferSettingsDict",
+    "DocDbDataProviderSettings",
+    "DocDbDataProviderSettingsDict",
+    "DocDbSettings",
+    "DocDbSettingsDict",
+    "DynamoDbSettings",
+    "DynamoDbSettingsDict",
+    "ElasticsearchSettings",
+    "ElasticsearchSettingsDict",
+    "Endpoint",
+    "EndpointDict",
+    "EndpointSetting",
+    "EndpointSettingDict",
+    "EngineVersion",
+    "EngineVersionDict",
+    "ErrorDetails",
+    "ErrorDetailsDict",
+    "Event",
+    "EventCategoryGroup",
+    "EventCategoryGroupDict",
+    "EventDict",
+    "EventSubscription",
+    "EventSubscriptionDict",
+    "ExportMetadataModelAssessmentMessage",
+    "ExportMetadataModelAssessmentMessageDict",
+    "ExportMetadataModelAssessmentResponse",
+    "ExportMetadataModelAssessmentResponseDict",
+    "ExportMetadataModelAssessmentResultEntry",
+    "ExportMetadataModelAssessmentResultEntryDict",
+    "ExportSqlDetails",
+    "ExportSqlDetailsDict",
+    "FailedDependencyFault",
+    "FailedDependencyFaultDict",
+    "FailedDependencyFaultError",
+    "FailedDependencyFaultErrorDict",
+    "Filter",
+    "FilterDict",
+    "FleetAdvisorLsaAnalysisResponse",
+    "FleetAdvisorLsaAnalysisResponseDict",
+    "FleetAdvisorSchemaObjectResponse",
+    "FleetAdvisorSchemaObjectResponseDict",
+    "GcpMySqlSettings",
+    "GcpMySqlSettingsDict",
+    "GetTargetSelectionRulesMessage",
+    "GetTargetSelectionRulesMessageDict",
+    "GetTargetSelectionRulesResponse",
+    "GetTargetSelectionRulesResponseDict",
+    "IbmDb2LuwDataProviderSettings",
+    "IbmDb2LuwDataProviderSettingsDict",
+    "IbmDb2Settings",
+    "IbmDb2SettingsDict",
+    "IbmDb2ZOsDataProviderSettings",
+    "IbmDb2ZOsDataProviderSettingsDict",
+    "ImportCertificateMessage",
+    "ImportCertificateMessageDict",
+    "ImportCertificateResponse",
+    "ImportCertificateResponseDict",
+    "InstanceProfile",
+    "InstanceProfileDict",
+    "InvalidCertificateFault",
+    "InvalidCertificateFaultDict",
+    "InvalidCertificateFaultError",
+    "InvalidCertificateFaultErrorDict",
+    "InvalidResourceStateFault",
+    "InvalidResourceStateFaultDict",
+    "InvalidResourceStateFaultError",
+    "InvalidResourceStateFaultErrorDict",
+    "InventoryData",
+    "InventoryDataDict",
+    "KafkaSettings",
+    "KafkaSettingsDict",
+    "KerberosAuthenticationSettings",
+    "KerberosAuthenticationSettingsDict",
+    "KinesisSettings",
+    "KinesisSettingsDict",
+    "KmsAccessDeniedFault",
+    "KmsAccessDeniedFaultDict",
+    "KmsAccessDeniedFaultError",
+    "KmsAccessDeniedFaultErrorDict",
+    "LakehouseSettings",
+    "LakehouseSettingsDict",
+    "Limitation",
+    "LimitationDict",
+    "ListTagsForResourceMessage",
+    "ListTagsForResourceMessageDict",
+    "ListTagsForResourceResponse",
+    "ListTagsForResourceResponseDict",
+    "MariaDbDataProviderSettings",
+    "MariaDbDataProviderSettingsDict",
+    "MetadataModelProperties",
+    "MetadataModelPropertiesDict",
+    "MetadataModelReference",
+    "MetadataModelReferenceDict",
+    "MicrosoftSqlServerDataProviderSettings",
+    "MicrosoftSqlServerDataProviderSettingsDict",
+    "MicrosoftSqlServerSettings",
+    "MicrosoftSqlServerSettingsDict",
+    "MigrationProject",
+    "MigrationProjectDict",
+    "ModifyConversionConfigurationMessage",
+    "ModifyConversionConfigurationMessageDict",
+    "ModifyConversionConfigurationResponse",
+    "ModifyConversionConfigurationResponseDict",
+    "ModifyDataMigrationMessage",
+    "ModifyDataMigrationMessageDict",
+    "ModifyDataMigrationResponse",
+    "ModifyDataMigrationResponseDict",
+    "ModifyDataProviderMessage",
+    "ModifyDataProviderMessageDict",
+    "ModifyDataProviderResponse",
+    "ModifyDataProviderResponseDict",
+    "ModifyEndpointMessage",
+    "ModifyEndpointMessageDict",
+    "ModifyEndpointResponse",
+    "ModifyEndpointResponseDict",
+    "ModifyEventSubscriptionMessage",
+    "ModifyEventSubscriptionMessageDict",
+    "ModifyEventSubscriptionResponse",
+    "ModifyEventSubscriptionResponseDict",
+    "ModifyInstanceProfileMessage",
+    "ModifyInstanceProfileMessageDict",
+    "ModifyInstanceProfileResponse",
+    "ModifyInstanceProfileResponseDict",
+    "ModifyMigrationProjectMessage",
+    "ModifyMigrationProjectMessageDict",
+    "ModifyMigrationProjectResponse",
+    "ModifyMigrationProjectResponseDict",
+    "ModifyReplicationConfigMessage",
+    "ModifyReplicationConfigMessageDict",
+    "ModifyReplicationConfigResponse",
+    "ModifyReplicationConfigResponseDict",
+    "ModifyReplicationInstanceMessage",
+    "ModifyReplicationInstanceMessageDict",
+    "ModifyReplicationInstanceResponse",
+    "ModifyReplicationInstanceResponseDict",
+    "ModifyReplicationSubnetGroupMessage",
+    "ModifyReplicationSubnetGroupMessageDict",
+    "ModifyReplicationSubnetGroupResponse",
+    "ModifyReplicationSubnetGroupResponseDict",
+    "ModifyReplicationTaskMessage",
+    "ModifyReplicationTaskMessageDict",
+    "ModifyReplicationTaskResponse",
+    "ModifyReplicationTaskResponseDict",
+    "MongoDbDataProviderSettings",
+    "MongoDbDataProviderSettingsDict",
+    "MongoDbSettings",
+    "MongoDbSettingsDict",
+    "MoveReplicationTaskMessage",
+    "MoveReplicationTaskMessageDict",
+    "MoveReplicationTaskResponse",
+    "MoveReplicationTaskResponseDict",
+    "MySqlDataProviderSettings",
+    "MySqlDataProviderSettingsDict",
+    "MySqlSettings",
+    "MySqlSettingsDict",
+    "NeptuneSettings",
+    "NeptuneSettingsDict",
+    "OracleDataProviderSettings",
+    "OracleDataProviderSettingsDict",
+    "OracleSettings",
+    "OracleSettingsDict",
+    "OrderableReplicationInstance",
+    "OrderableReplicationInstanceDict",
+    "PendingMaintenanceAction",
+    "PendingMaintenanceActionDict",
+    "PostgreSqlDataProviderSettings",
+    "PostgreSqlDataProviderSettingsDict",
+    "PostgreSqlSettings",
+    "PostgreSqlSettingsDict",
+    "PremigrationAssessmentStatus",
+    "PremigrationAssessmentStatusDict",
+    "ProcessedObject",
+    "ProcessedObjectDict",
+    "Progress",
+    "ProgressDict",
+    "ProvisionData",
+    "ProvisionDataDict",
+    "RdsConfiguration",
+    "RdsConfigurationDict",
+    "RdsRecommendation",
+    "RdsRecommendationDict",
+    "RdsRequirements",
+    "RdsRequirementsDict",
+    "RebootReplicationInstanceMessage",
+    "RebootReplicationInstanceMessageDict",
+    "RebootReplicationInstanceResponse",
+    "RebootReplicationInstanceResponseDict",
+    "Recommendation",
+    "RecommendationData",
+    "RecommendationDataDict",
+    "RecommendationDict",
+    "RecommendationSettings",
+    "RecommendationSettingsDict",
+    "RedisSettings",
+    "RedisSettingsDict",
+    "RedshiftDataProviderSettings",
+    "RedshiftDataProviderSettingsDict",
+    "RedshiftSettings",
+    "RedshiftSettingsDict",
+    "RefreshSchemasMessage",
+    "RefreshSchemasMessageDict",
+    "RefreshSchemasResponse",
+    "RefreshSchemasResponseDict",
+    "RefreshSchemasStatus",
+    "RefreshSchemasStatusDict",
+    "ReloadReplicationTablesMessage",
+    "ReloadReplicationTablesMessageDict",
+    "ReloadReplicationTablesResponse",
+    "ReloadReplicationTablesResponseDict",
+    "ReloadTablesMessage",
+    "ReloadTablesMessageAwsDatabaseMigrationServiceOperationsApi",
+    "ReloadTablesMessageAwsDatabaseMigrationServiceOperationsApiDict",
+    "ReloadTablesMessageDict",
+    "ReloadTablesResponse",
+    "ReloadTablesResponseDict",
+    "RemoveTagsFromResourceMessage",
+    "RemoveTagsFromResourceMessageDict",
+    "Replication",
+    "ReplicationConfig",
+    "ReplicationConfigDict",
+    "ReplicationDict",
+    "ReplicationInstance",
+    "ReplicationInstanceDict",
+    "ReplicationInstanceTaskLog",
+    "ReplicationInstanceTaskLogDict",
+    "ReplicationPendingModifiedValues",
+    "ReplicationPendingModifiedValuesDict",
+    "ReplicationStats",
+    "ReplicationStatsDict",
+    "ReplicationSubnetGroup",
+    "ReplicationSubnetGroupDict",
+    "ReplicationTask",
+    "ReplicationTaskAssessmentResult",
+    "ReplicationTaskAssessmentResultDict",
+    "ReplicationTaskAssessmentRun",
+    "ReplicationTaskAssessmentRunDict",
+    "ReplicationTaskAssessmentRunProgress",
+    "ReplicationTaskAssessmentRunProgressDict",
+    "ReplicationTaskAssessmentRunResultStatistic",
+    "ReplicationTaskAssessmentRunResultStatisticDict",
+    "ReplicationTaskDict",
+    "ReplicationTaskIndividualAssessment",
+    "ReplicationTaskIndividualAssessmentDict",
+    "ReplicationTaskStats",
+    "ReplicationTaskStatsDict",
+    "ResourceNotFoundFault",
+    "ResourceNotFoundFaultDict",
+    "ResourceNotFoundFaultError",
+    "ResourceNotFoundFaultErrorDict",
+    "ResourcePendingMaintenanceActions",
+    "ResourcePendingMaintenanceActionsDict",
+    "RunFleetAdvisorLsaAnalysisResponse",
+    "RunFleetAdvisorLsaAnalysisResponseDict",
+    "S3Settings",
+    "S3SettingsDict",
+    "ScApplicationAttributes",
+    "ScApplicationAttributesDict",
+    "SchemaConversionRequest",
+    "SchemaConversionRequestDict",
+    "SchemaResponse",
+    "SchemaResponseDict",
+    "SchemaShortInfoResponse",
+    "SchemaShortInfoResponseDict",
+    "ServerShortInfoResponse",
+    "ServerShortInfoResponseDict",
+    "SourceDataSetting",
+    "SourceDataSettingDict",
+    "StartDataMigrationMessage",
+    "StartDataMigrationMessageDict",
+    "StartDataMigrationResponse",
+    "StartDataMigrationResponseDict",
+    "StartExtensionPackAssociationMessage",
+    "StartExtensionPackAssociationMessageDict",
+    "StartExtensionPackAssociationResponse",
+    "StartExtensionPackAssociationResponseDict",
+    "StartMetadataModelAssessmentMessage",
+    "StartMetadataModelAssessmentMessageDict",
+    "StartMetadataModelAssessmentResponse",
+    "StartMetadataModelAssessmentResponseDict",
+    "StartMetadataModelConversionMessage",
+    "StartMetadataModelConversionMessageDict",
+    "StartMetadataModelConversionResponse",
+    "StartMetadataModelConversionResponseDict",
+    "StartMetadataModelCreationMessage",
+    "StartMetadataModelCreationMessageDict",
+    "StartMetadataModelCreationResponse",
+    "StartMetadataModelCreationResponseDict",
+    "StartMetadataModelExportAsScriptMessage",
+    "StartMetadataModelExportAsScriptMessageDict",
+    "StartMetadataModelExportAsScriptResponse",
+    "StartMetadataModelExportAsScriptResponseDict",
+    "StartMetadataModelExportToTargetMessage",
+    "StartMetadataModelExportToTargetMessageDict",
+    "StartMetadataModelExportToTargetResponse",
+    "StartMetadataModelExportToTargetResponseDict",
+    "StartMetadataModelImportMessage",
+    "StartMetadataModelImportMessageDict",
+    "StartMetadataModelImportResponse",
+    "StartMetadataModelImportResponseDict",
+    "StartRecommendationsRequest",
+    "StartRecommendationsRequestDict",
+    "StartRecommendationsRequestEntry",
+    "StartRecommendationsRequestEntryDict",
+    "StartReplicationMessage",
+    "StartReplicationMessageDict",
+    "StartReplicationResponse",
+    "StartReplicationResponseDict",
+    "StartReplicationTaskAssessmentMessage",
+    "StartReplicationTaskAssessmentMessageDict",
+    "StartReplicationTaskAssessmentResponse",
+    "StartReplicationTaskAssessmentResponseDict",
+    "StartReplicationTaskAssessmentRunMessage",
+    "StartReplicationTaskAssessmentRunMessageDict",
+    "StartReplicationTaskAssessmentRunResponse",
+    "StartReplicationTaskAssessmentRunResponseDict",
+    "StartReplicationTaskMessage",
+    "StartReplicationTaskMessageDict",
+    "StartReplicationTaskResponse",
+    "StartReplicationTaskResponseDict",
+    "StatementProperties",
+    "StatementPropertiesDict",
+    "StopDataMigrationMessage",
+    "StopDataMigrationMessageDict",
+    "StopDataMigrationResponse",
+    "StopDataMigrationResponseDict",
+    "StopReplicationMessage",
+    "StopReplicationMessageDict",
+    "StopReplicationResponse",
+    "StopReplicationResponseDict",
+    "StopReplicationTaskMessage",
+    "StopReplicationTaskMessageDict",
+    "StopReplicationTaskResponse",
+    "StopReplicationTaskResponseDict",
+    "Subnet",
+    "SubnetDict",
+    "SupportedEndpointType",
+    "SupportedEndpointTypeDict",
+    "SybaseAseDataProviderSettings",
+    "SybaseAseDataProviderSettingsDict",
+    "SybaseSettings",
+    "SybaseSettingsDict",
+    "TableStatistics",
+    "TableStatisticsDict",
+    "TableToReload",
+    "TableToReloadDict",
+    "TagModel",
+    "TagModelDict",
+    "TargetDataSetting",
+    "TargetDataSettingDict",
+    "TestConnectionMessage",
+    "TestConnectionMessageDict",
+    "TestConnectionResponse",
+    "TestConnectionResponseDict",
+    "TimestreamSettings",
+    "TimestreamSettingsDict",
+    "UpdateSubscriptionsToEventBridgeMessage",
+    "UpdateSubscriptionsToEventBridgeMessageDict",
+    "UpdateSubscriptionsToEventBridgeResponse",
+    "UpdateSubscriptionsToEventBridgeResponseDict",
+    "VpcSecurityGroupMembership",
+    "VpcSecurityGroupMembershipDict",
+]
